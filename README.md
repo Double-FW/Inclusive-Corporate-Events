@@ -112,7 +112,7 @@ The resources below are all hosted in public repositories owned by Double-FW. Ea
 | Resource | How it can support event delivery | Relevant stages and checks |
 | --- | --- | --- |
 | [Little Book of Accessibility Thinking](https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/The_Little_Book_Of_Accessibility_Thinking.md) | Support inclusive decision-making and reflective practice. | LC-00, LC-05, LC-06, REV |
-| [Inclusive Digital Service Outcome Dataset](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/main/Inclusive_Digital_Service_Outcome_Dataset.md) | Define and evaluate task completion, usability and participation outcomes. | LC-02, LC-03, REV |
+| [Design Thinking: service outcomes (IDSO) (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md) | Define and evaluate task completion, usability and participation outcomes. | LC-02, LC-03, REV |
 | [Task Analysis for Comparative Accessibility Evaluation](https://github.com/Double-FW/Task-Analysis-for-Comparative-Accessibility-Evaluation-of-Internal-Systems/blob/main/TA%20Methodology.md) | Compare service journeys and access outcomes systematically. | LC-02, LC-03, REV |
 
 ### Applying and maintaining these resources
