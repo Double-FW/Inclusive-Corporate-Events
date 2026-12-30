@@ -75,7 +75,7 @@ The resources below are all hosted in public repositories owned by Double-FW. Ea
 | [Accessibility and Inclusion Policy Creation Guide](https://github.com/Double-FW/Inclusion-and-Accessibility-Policy/blob/main/Accessibility_and_Inclusion_Policy_Creation_Guide.md) | Translate organisational commitments into event-specific requirements and accountable actions. | LC-00, LC-01, LC-02, GOV, REQ |
 | [Policy RACI and Steering Group Guide](https://github.com/Double-FW/Inclusion-and-Accessibility-Policy/blob/main/Accessibility_and_Inclusion_Policy_RACI_and_Steering_Group_Guide.md) | Establish roles, approvals and governance. | LC-00, GOV |
 | [Executive Commitments on Disability Inclusion](https://github.com/Double-FW/Executive-and-Organisational-Commitments/blob/main/Commitments%20on%20Disability%20Inclusion.md) | Connect event accessibility to organisational objectives and leadership accountability. | LC-00, GOV |
-| [Disability Inclusion and Accessibility: Maturity, RACI and Impact Framework](https://github.com/Double-FW/Organisation_Governance_and_Strategy/blob/main/Accessibility%20RACI.md) | Allocate organisational responsibilities and measure progress. | LC-00, GOV |
+| [AI Accessibility Maturity Model: programme operating and reporting map](https://github.com/Double-FW/AI-Accessibility-Maturity-Model/blob/main/Programme_Operating_and_Reporting_Map.md) | Connect responsibilities, evidence and progress to programme delivery; the assessment method is a draft practitioner pilot. | LC-00, GOV |
 | [Managing Embedded Accessibility and Inclusive Design](https://github.com/Double-FW/Managing-Embedded-Accessibility-and-Inclusive-Design/blob/main/Managing_Embedded_Accessibility_and_Inclusive_Design.md) | Embed inclusion into delivery decisions, procurement and change management. | LC-00, LC-03, GOV |
 | [Ethical and Inclusive Use of Data Relating to Disabled People](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/main/Ethical%20and%20Inclusive%20Use%20of%20Data%20Relating%20to%20Disabled%20People.md) | Ensure access data is handled proportionately and lawfully. | LC-02, LC-03, REQ, OPS |
 | [Accessibility Champions Network Guidance](https://github.com/Double-FW/Accessibility-Champions/blob/main/Accessibility-Champions-Network-Guidance.md) | Build distributed capability, sponsorship and operational support. | LC-00, LC-03, OPS |
@@ -104,14 +104,14 @@ The resources below are all hosted in public repositories owned by Double-FW. Ea
 | Resource | How it can support event delivery | Relevant stages and checks |
 | --- | --- | --- |
 | [Accessible Design, Code and Testing RAG Template](https://github.com/Double-FW/Accessible-Design-Code-and-Testing-RAG-Template/blob/main/Accessible_Generation_and_Testing_RAG_Template.md) | Define and assess accessible digital requirements and test evidence. | LC-02, LC-03, DIG |
-| [Accessibility QA Plan for Axe Core and Keyboard Testing](https://github.com/Double-FW/Phased-Approach-to-integrating-Accessibility-into-QA/blob/main/Accessibility_QA_Axe_Core_Keyboard_Test_Plan.md) | Review event registration and digital journeys against keyboard and technical checks. | LC-02, LC-03, DIG |
+| [Accessibility QA Plan for Axe Core and Keyboard Testing](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_QA_Axe_Core_Keyboard_Test_Plan.md) | Review event registration and digital journeys against keyboard and technical checks. | LC-02, LC-03, DIG |
 | [Inclusive Chatbot Interfaces Reference](https://github.com/Double-FW/Accessible-Chatbots/blob/main/Inclusive_Chatbot_Interface_Reference.md) | Review event help and registration assistants for clarity, alternatives and accessible interaction design. | LC-01, LC-02, DIG |
 
 ### Inclusive thinking, evaluation and organisational learning
 
 | Resource | How it can support event delivery | Relevant stages and checks |
 | --- | --- | --- |
-| [Little Book of Accessibility Thinking](https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/Knowledge%20Base%20Documents/The_Little_Book_Of_Accessibility_Thinking.md) | Support inclusive decision-making and reflective practice. | LC-00, LC-05, LC-06, REV |
+| [Little Book of Accessibility Thinking](https://github.com/Double-FW/The-Little-Book-of-Accessibility/blob/main/The_Little_Book_Of_Accessibility_Thinking.md) | Support inclusive decision-making and reflective practice. | LC-00, LC-05, LC-06, REV |
 | [Design Thinking: service outcomes (IDSO) (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md) | Define and evaluate task completion, usability and participation outcomes. | LC-02, LC-03, REV |
 | [Task Analysis for Comparative Accessibility Evaluation](https://github.com/Double-FW/Task-Analysis-for-Comparative-Accessibility-Evaluation-of-Internal-Systems/blob/main/TA%20Methodology.md) | Compare service journeys and access outcomes systematically. | LC-02, LC-03, REV |
 
