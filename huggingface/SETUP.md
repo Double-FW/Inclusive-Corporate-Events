@@ -25,7 +25,7 @@ The destination is fixed in the reviewed configuration. The publisher only updat
 - Pull requests do not publish; publishing is restricted to the default branch.
 - If managed files have not changed, no Hugging Face commit is created.
 - Managed files are the dataset card, MIT licence copy, full-document and heading-level JSONL records, provenance, record schema, and export manifest.
-- The full-document and section configurations overlap by design. The document records contain the README, AGENTS instructions, and three event guidance documents. Section records come from the lifecycle, detailed guide, and venue and delivery checklist.
+- The full-document and section configurations overlap by design. The document records contain the README, AGENTS instructions, the three original event guidance documents and the practitioner guide. Section records come from the lifecycle, detailed guide, checklist and practitioner guide. The new guide is split by individual check and non-overlapping chapter introduction (excluding the reference index and source register); those reference tables remain in the full document. The traceability and editorial validation files stay in GitHub, not in the retrieval corpus.
 - The GitHub source must remain public and declare MIT. The workflow uses GitHub's read-only token for that check; `HF_TOKEN` is available only to the publishing step.
 
 If a run fails, open that run's job log. Common causes include a missing or incorrectly scoped token, a destination that has not been initialized, source visibility or licence changes, or an API error. Do not share credentials in issues, logs, or chat.

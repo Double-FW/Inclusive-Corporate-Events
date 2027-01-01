@@ -7,12 +7,14 @@
     "README.md",
     "Disabled-Attendee-Corporate-Event-Lifecycle.md",
     "Corporate Event Accessibility Guide.md",
-    "Inclusive_Live_Event_Venue_and_Delivery_Checklist.md"
+    "Inclusive_Live_Event_Venue_and_Delivery_Checklist.md",
+    "Inclusive_Corporate_Events_Guide.md"
   ],
   "chunk_files": [
     "Disabled-Attendee-Corporate-Event-Lifecycle.md",
     "Corporate Event Accessibility Guide.md",
-    "Inclusive_Live_Event_Venue_and_Delivery_Checklist.md"
+    "Inclusive_Live_Event_Venue_and_Delivery_Checklist.md",
+    "Inclusive_Corporate_Events_Guide.md"
   ],
   "source_files": [
     "AGENTS.md",
@@ -20,6 +22,7 @@
     "Disabled-Attendee-Corporate-Event-Lifecycle.md",
     "Corporate Event Accessibility Guide.md",
     "Inclusive_Live_Event_Venue_and_Delivery_Checklist.md",
+    "Inclusive_Corporate_Events_Guide.md",
     "LICENSE"
   ]
 }

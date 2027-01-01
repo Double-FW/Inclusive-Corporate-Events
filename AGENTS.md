@@ -1,8 +1,8 @@
 ---
 title: "AI Agent Guidance for Inclusive Corporate Event Delivery"
-version: "2.1"
+version: "2.2"
 author: "Double FW"
-date: "2026-11-01"
+date: "2027-01-01"
 license: "MIT"
 language: "en-GB"
 repository: "Double-FW/Inclusive-Corporate-Events"
@@ -20,6 +20,9 @@ related_documents:
   - "Corporate Event Accessibility Guide.md"
   - "Disabled-Attendee-Corporate-Event-Lifecycle.md"
   - "Inclusive_Live_Event_Venue_and_Delivery_Checklist.md"
+  - "Inclusive_Corporate_Events_Guide.md"
+  - "Inclusive_Corporate_Events_Traceability.md"
+  - "Inclusive_Corporate_Events_Validation.md"
 checklist_contract:
   file: "Inclusive_Live_Event_Venue_and_Delivery_Checklist.md"
   reviewed_version: "2.0"
@@ -50,6 +53,8 @@ This guidance complements:
 - the lifecycle document for stage-by-stage event responsibilities and outcomes
 - the detailed guide for methods, examples and supporting resources
 - the checklist for the authoritative catalogue of event-access checks
+- [the practitioner guide](Inclusive_Corporate_Events_Guide.md) for the rationale, barriers, practical approaches and examples for every check
+- [traceability](Inclusive_Corporate_Events_Traceability.md) and [editorial validation](Inclusive_Corporate_Events_Validation.md) for source audit, not event evidence
 
 Use LC-00–06 from the lifecycle as the canonical stages; use the guide for methods and supporting resources; and use the checklist as the authoritative catalogue of checks. The agent must not treat a supplier statement, a draft plan, a generic policy or an automated test result as proof that an event is accessible.
 
@@ -571,10 +576,16 @@ Use public Double-FW repository material and the resources it links to for sourc
 
 Preserve semantic Markdown in generated documentation: one descriptive level-one heading, ordered heading hierarchy, actual lists and task lists, header rows for comparison tables, descriptive links and clear structure.
 
+### 15.1 Retrieval and cross-guide use
+
+For RAG, MCP or agent-supported work, retrieve the canonical checklist ID and its LC-00–06 mapping first, then the practitioner guide’s matching requirement section for rationale and practical approaches; consult the operational guide and lifecycle for decisions and methods. Retain source revision, path, line ranges and scope. Retrieve the relevant chapter context when individual sections depend on qualifications. Examples are illustrative and do not constitute participant evidence. If a summary conflicts with the canonical checklist, record the discrepancy and escalate rather than silently redefining the check.
+
+Do not index the traceability or editorial validation report as independent guidance. The curated export includes the full practitioner document and scoped chapter introductions and individual requirement sections; reference tables remain available via the full document. For cross-guide requirements, use linked workplace, employee lifecycle and manager/HR resources for their distinct remit, not to replace this event lifecycle or its evidence states. No deployed RAG or MCP service is provided.
+
 ## 16. Document control
 
-- Version: 2.1
-- Date: 1 November 2026
+- Version: 2.2
+- Date: 1 January 2027
 - Checklist baseline: version 2.0; 108 checks; see metadata for reviewed content revision
 - Review cycle: annually and after material changes to companion guidance, event systems, data practices, venues or suppliers
 - Responsibility: event leadership, access lead, communications, production, venue and privacy owners
@@ -587,3 +598,4 @@ Preserve semantic Markdown in generated documentation: one descriptive level-one
 | 1.1 | 30 October 2026 | Integrated the 90-item venue and delivery checklist, required companion reading, evidence status contract, specifications and enquiries, and booking and handover rules | Double FW |
 | 2.0 | 31 October 2026 | Aligned LC-00–06 and 108-check contract; implemented survey, privacy and recording requirements, AAC and interpreter participation rules, and event review guidance | Double FW |
 | 2.1 | 1 November 2026 | Tightened AI approval boundaries, clarified AI publishing duties, strengthened privacy rules for notes/transcripts, improved evidence and supplier comparison language, and reduced repetition for operational clarity | Double FW |
+| 2.2 | 1 January 2027 | Added practitioner guide and source audit navigation; specified canonical-first retrieval and cross-guide boundaries | Double FW |

@@ -1,8 +1,8 @@
 ---
 title: "Inclusive Corporate Events"
-version: "2.1"
+version: "2.2"
 author: "Gareth Ford Williams and Double FW Ltd"
-date: "2026-11-01"
+date: "2027-01-01"
 license: "MIT"
 language: "en-GB"
 repository: "Double-FW/Inclusive-Corporate-Events"
@@ -19,16 +19,21 @@ Use these resources for in-person, remote and hybrid conferences, meetings, laun
 
 Accessibility is part of event quality from the first design decision to the next event's improvements. Entering the building, watching a livestream or completing a checklist does not establish that disabled people can participate with dignity and choice. Access and inclusion must be handled through the event lifecycle and verified against actual configured delivery.
 
-## Start here: four documents with distinct purposes
+## Start here: event guidance and supporting documents
 
 | Document | What it provides | Use it to |
 | --- | --- | --- |
 | [Disabled Attendee Corporate Event Lifecycle](Disabled-Attendee-Corporate-Event-Lifecycle.md) | The canonical lifecycle: participation outcomes, organiser actions, responsibilities, handovers and review points. | Define the event stage, responsibilities and evidence trail. |
 | [Corporate Event Accessibility Guide](Corporate%20Event%20Accessibility%20Guide.md) | Detailed approaches, methodologies, examples and supporting resources. | Plan practical delivery, including methods, supplier questions and evaluation. |
 | [Inclusive Live Event Venue and Delivery Checklist](Inclusive_Live_Event_Venue_and_Delivery_Checklist.md) | The canonical catalogue of 108 stable-ID checks, with lifecycle mappings, specific clauses and evidence states. | Assess actual activities, venues, rooms, routes, digital platforms and services. |
+| [Inclusive Corporate Events: practitioner guide](Inclusive_Corporate_Events_Guide.md) | Five parts, 28 chapters and explanatory guidance for all 108 checks: outcomes, barriers, examples, responsibilities and evidence. | Understand the rationale, practical options and trade-offs; Chapter 25 locates each check. |
 | [AI Agent Guidance](AGENTS.md) | Agent operating rules, authority boundaries, evidence requirements, privacy safeguards, escalation and structured records. | Govern AI-supported planning, review, drafting and access-risk analysis. |
 
-Read the lifecycle first, use the guide to select methods, and apply the checklist to the actual activities and configuration. When using AI, also read AGENTS.md before the task. The documents complement each other and should be kept aligned when material changes are made.
+Read the lifecycle first, use the operational guide to select methods and the practitioner guide to understand barriers and approaches, then apply the canonical checklist to the actual activities and configuration. When using AI, also read AGENTS.md before the task. The documents complement each other and should be kept aligned when material changes are made.
+
+The [requirements traceability](Inclusive_Corporate_Events_Traceability.md) maps all 108 checks to the practitioner guide; the [editorial validation report](Inclusive_Corporate_Events_Validation.md) records the initial source review and publication checks. Neither is an event assessment.
+
+The practitioner guide is Batch 2 in the four-guide collection, alongside [Inclusive Workplace Design](https://github.com/Double-FW/Accessible-Workspaces-Checklist/blob/main/Inclusive_Workplace_Design_Guide.md), [Disabled Employee Lifecycle](https://github.com/Double-FW/Disabled-Employee-Lifecycle) and [Inclusion for Managers and HR Systems](https://github.com/Double-FW/Inclusion-for-Managers-and-HR-Systems). Each addresses a distinct context; use this repository’s event evidence codes for events.
 
 ## The shared event lifecycle
 
@@ -60,7 +65,7 @@ Stages overlap. Plan evaluation before delivery, receive and update requests thr
 - **Accessible participation:** Q&A, polls, voting, apps, round tables and workshops with equivalent alternatives. Allow time for signed-language interpretation, processing and augmentative or alternative communication, not just the nominal session time.
 - **Privacy with effective access:** proportionate rules for smart glasses, recording devices, AI note-takers and remote assistance. Address speaker restrictions and privacy-sensitive areas privately and proportionately.
 - **Accountable evidence and recovery:** distinguish reported, planned, confirmed and verified provision. Missing evidence is not a pass; accepting a risk does not turn a barrier into a resolved one. Name who is responsible for each action and review point.
-- **Evaluation beyond attendance:** offer in-person, remote and mixed-mode attendees the guide's eight-question anonymous survey: participation mode, optional self-selected functional needs, travel and arrival experience, content communication, participation barriers, support quality, and recommendations for improvement.
+- **Evaluation beyond attendance:** offer in-person, remote and mixed-mode attendees the guide's eight-question anonymous survey: participation mode, optional overlapping functional needs, five satisfaction ratings and one optional comment. Every question is voluntary; the survey complements full lifecycle evaluation.
 
 Autonomy includes choosing and controlling assistance. Do not require unsupported participation, routine diagnosis disclosure or a single communication method. Functional needs may overlap and need more than one form of support.
 
@@ -125,9 +130,15 @@ Only Double-FW GitHub resources are linked in this related-resources section. So
 
 ## Contributing and maintaining the document set
 
-Keep the four core documents aligned when changing stages, checks or methods. Preserve existing checklist IDs; add new IDs for new controls, update the mapping and count, and refresh AGENTS.md's authority and review guidance when the operating model changes.
+Keep the core documents and practitioner guidance aligned when changing stages, checks or methods. Preserve existing checklist IDs; add new IDs for new controls, update the mapping and count, and refresh AGENTS.md's authority and review guidance when the operating model changes.
 
 Review relevant guidance with disabled contributors and delivery specialists. Keep technical conformance, operational delivery, participant experience and legal applicability distinct. Record uncertainties, assumptions and decisions clearly so evidence and responsibility remain auditable.
+
+## Retrieval and AI-assisted use
+
+The curated [Hugging Face dataset](https://huggingface.co/datasets/GarethFW/Inclusive_Corporate_Events) exports the existing core documents and the practitioner guide. Retrieve by checklist ID and lifecycle stage; use the checklist as authority for scope and the practitioner guide for explanation. For the new guide, the exporter emits individual requirement sections and chapter introductions, not whole overlapping part/chapter blocks or duplicated reference tables. The full guide is available for context. The traceability and editorial validation documents remain in GitHub for audit and are excluded from the retrieval dataset.
+
+For RAG or MCP integrations, preserve source revision, path, line ranges, evidence limits and status; do not treat illustrative scenarios as real cases or retrieved text as approval or verified event evidence. Use the [agent guidance](AGENTS.md) for authority, privacy and human escalation. The repository supplies source data, not a deployed MCP or RAG service. See [sync setup](huggingface/SETUP.md).
 
 ## Licence
 
@@ -135,7 +146,7 @@ This repository is licensed under the [MIT License](LICENSE). Check each support
 
 ## Document control
 
-Version 2.1, dated 1 November 2026. Updated to describe the coordinated four-document set, LC-00–06 lifecycle, 108-check catalogue, AGENTS.md authority framework, privacy and evidence rules, and related Double-FW delivery resources. Review after material changes to event systems, venues, suppliers, guidance or privacy practices.
+Version 2.2, dated 1 January 2027. Added the practitioner guide, traceability and editorial validation, and retrieval navigation while preserving the 108-check catalogue, LC-00–06 lifecycle, authority framework and evidence rules. Review after material changes to event systems, venues, suppliers, guidance or privacy practices.
 
 ## About the author
 
